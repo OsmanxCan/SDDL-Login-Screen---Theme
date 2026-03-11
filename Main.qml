@@ -3,7 +3,6 @@ import QtQuick 2.15
 import QtQuick.Layouts 1.15
 import QtQuick.Controls 2.15
 import SddmComponents 2.0
-import QtMultimedia 6.0
 import "components"
 
 Item {
@@ -47,44 +46,15 @@ Item {
         height: root.height
         clip: true
 
-        // 1. Koyu base
         Rectangle { anchors.fill: parent; color: "#0A1628" }
 
-        // 2. Video player
-        MediaPlayer {
-            id: bgVideo
-            source: Qt.resolvedUrl("background.mp4")
-            loops: MediaPlayer.Infinite
-            audioOutput: AudioOutput { volume: 0 }
-            videoOutput: bgVideoOut
-            Component.onCompleted: bgVideo.play()
-            onErrorOccurred: function(error, errorString) {
-                console.log("Video error:", error, errorString)
-            }
-        }
-
-        // 3. Video output — fade-in
-        VideoOutput {
-            id: bgVideoOut
+        Image {
             anchors.fill: parent
-            fillMode: VideoOutput.PreserveAspectCrop
-            opacity: 0
-
-            NumberAnimation on opacity {
-                id: videoFadeIn
-                from: 0; to: 0.55
-                duration: 1800
-                easing.type: Easing.OutCubic
-                running: false
-            }
-
-            Connections {
-                target: bgVideo
-                function onPlaybackStateChanged() {
-                    if (bgVideo.playbackState === MediaPlayer.PlayingState)
-                        videoFadeIn.running = true
-                }
-            }
+            source: Qt.resolvedUrl("background.png")
+            fillMode: Image.PreserveAspectCrop
+            smooth: true
+            opacity: 0.55
+            asynchronous: true
         }
 
         // 4. Koyu gradient overlay
