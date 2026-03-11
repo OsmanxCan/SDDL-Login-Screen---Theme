@@ -1,0 +1,16 @@
+-rootPath
+/home/can/canlogin
+-cmake-output
+-output-file
+/home/can/canlogin/build/Desktop-Debug/.qt/qml_imports/appcanlogin_conf.cmake
+-importPath
+/home/can/canlogin/build/Desktop-Debug
+-importPath
+/home/can/canlogin/build/Desktop-Debug/canlogin
+-importPath
+/usr/lib/qt6/qml
+-qrcFiles
+/home/can/canlogin/build/Desktop-Debug/.qt/rcc/qmake_canlogin.qrc
+/home/can/canlogin/build/Desktop-Debug/.qt/rcc/appcanlogin_raw_qml_0.qrc
+/home/can/canlogin/build/Desktop-Debug/.qt/rcc/appcanlogin_raw_res_0.qrc
+/home/can/canlogin/build/Desktop-Debug/.qt/rcc/appcanlogin_raw_qml_0_extra_qmldirs.qrc

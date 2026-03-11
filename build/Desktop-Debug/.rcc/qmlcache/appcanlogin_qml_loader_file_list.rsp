@@ -1,0 +1,12 @@
+--resource
+/home/can/canlogin/build/Desktop-Debug/.qt/rcc/qmake_canlogin.qrc
+--resource
+/home/can/canlogin/build/Desktop-Debug/.qt/rcc/appcanlogin_raw_qml_0.qrc
+--resource
+/home/can/canlogin/build/Desktop-Debug/.qt/rcc/appcanlogin_raw_res_0.qrc
+--resource
+/home/can/canlogin/build/Desktop-Debug/.qt/rcc/appcanlogin_raw_qml_0_extra_qmldirs.qrc
+/qt/qml/canlogin/Main.qml
+/qt/qml/canlogin/components/UserSelector.qml
+/qt/qml/canlogin/components/Clock.qml
+/qt/qml/canlogin/components/InfoWidgets.qml

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/canlogin/">
+    <file alias="theme.conf">/home/can/canlogin/theme.conf</file>
+  </qresource>
+</RCC>
+

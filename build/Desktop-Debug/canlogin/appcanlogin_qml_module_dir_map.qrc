@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/canlogin">/home/can/canlogin/build/Desktop-Debug/canlogin</file>
+
+  </qresource>
+</RCC>

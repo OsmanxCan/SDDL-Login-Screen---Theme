@@ -1,0 +1,9 @@
+module canlogin
+typeinfo appcanlogin.qmltypes
+prefer :/qt/qml/canlogin/
+Main 1.0 Main.qml
+UserSelector 1.0 components/UserSelector.qml
+Clock 1.0 components/Clock.qml
+InfoWidgets 1.0 components/InfoWidgets.qml
+depends QtQuick
+

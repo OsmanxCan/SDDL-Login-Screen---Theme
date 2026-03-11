@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/qt/qml/canlogin/">
+    <file alias="Main.qml">/home/can/canlogin/Main.qml</file>
+    <file alias="components/UserSelector.qml">/home/can/canlogin/components/UserSelector.qml</file>
+    <file alias="components/Clock.qml">/home/can/canlogin/components/Clock.qml</file>
+    <file alias="components/InfoWidgets.qml">/home/can/canlogin/components/InfoWidgets.qml</file>
+  </qresource>
+</RCC>
+
